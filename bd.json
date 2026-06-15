@@ -1,0 +1,23 @@
+[
+    {
+        "nome": "Fulano",
+        "data_nasc": "15/08/2010",
+        "cpf": 12345678900,
+        "email": "fulano@gmail.com",
+        "senha": "fu123"
+    },
+    {
+        "nome": "Ciclano",
+        "data_nasc": "10/07/2010",
+        "cpf": 76543290700,
+        "email": "ciclano@gmail.com",
+        "senha": "ci123"
+    },
+    {
+        "nome": "Mario",
+        "data_nasc": "06/07/2010",
+        "cpf": 98653543200,
+        "email": "mario@gmail.com",
+        "senha": "ma123"
+    }
+]
